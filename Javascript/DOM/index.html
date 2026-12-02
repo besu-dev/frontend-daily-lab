@@ -1,11 +1,101 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>DOM ClassList Practice</title>
+
+    <style>
+        .box {
+            width: 150px;
+            height: 150px;
+            border: 2px solid black;
+            border-radius: 10px;
+            margin: 20px;
+            transition: 0.3s;
+        }
+
+        .red {
+            background-color: red;
+
+        }
+
+        .blue {
+            background-color: blue;
+        }
+
+        .circle {
+            border-radius: 50%;
+        }
+    </style>
 </head>
+
 <body>
-    
+
+    <h1>DOM ClassList Practice</h1>
+
+    <div class="box" id="myBox"></div>
+
+    <button id="redBtn">Red</button>
+    <button id="blueBtn">Blue</button>
+    <button id="removeBtn">Remove Color</button>
+    <button id="circleBtn">Toggle Circle</button>
+
+    <input type="text" id="username">
+
+    <p id="result"></p>
+
+    <script>
+
+        let input = document.querySelector("#username");
+
+        let result = document.querySelector("#result");
+
+        input.addEventListener("input", function () {
+
+            result.textContent = input.value;
+
+        });
+
+        let box = document.querySelector("#myBox");
+
+        let redBtn = document.querySelector("#redBtn");
+        let blueBtn = document.querySelector("#blueBtn");
+        let removeBtn = document.querySelector("#removeBtn");
+        let circleBtn = document.querySelector("#circleBtn");
+
+        // Add red class
+        redBtn.addEventListener("click", function () {
+            box.classList.add("red");
+            box.classList.remove("blue");
+        });
+
+        redBtn.addEventListener("mouseover", function () {
+            redBtn.style.color = "red";
+        })
+
+        redBtn.addEventListener("mouseout", function () {
+            redBtn.style.color = "blue";
+        })
+        // Add blue class
+        blueBtn.addEventListener("click", function () {
+            box.classList.add("blue");
+            box.classList.remove("red");
+        });
+
+        // Remove colors
+        removeBtn.addEventListener("click", function () {
+            box.classList.remove("red", "blue");
+        });
+
+        // Toggle circle
+        circleBtn.addEventListener("click", function () {
+            box.classList.toggle("circle");
+        });
+
+    </script>
+
 </body>
+
 </html>

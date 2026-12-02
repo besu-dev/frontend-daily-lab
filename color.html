@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        div {
+            margin: 10px;
+        }
+
+        input {
+            padding: 6px 5px;
+            border-radius: 5px;
+            border: 1px solid gray;
+            outline: none;
+        }
+    </style>
+</head>
+
+<body>
+    <form action="" id="form">
+        <div><label for="">user name:</label>
+            <input type="text">
+        </div>
+        <div><label for="">password :</label>
+            <input type="password">
+        </div>
+
+        <input type="submit" value="submit">
+
+
+        <script>
+            let btn = document.getElementById('form');
+
+            btn.addEventListener('submit', (event) => {
+                event.preventDefault();
+                alert("form is submitted ");
+            })
+        </script>
+    </form>
+</body>
+
+</html>

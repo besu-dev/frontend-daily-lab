@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid</title>
+
+    <style>
+        /*
+        GRID:
+        - Grid is a CSS layout system used to arrange and align HTML elements.
+        - It helps distribute space between elements automatically.
+        - It makes layouts flexible without needing to know exact element sizes.
+        */
+        .grid-container {
+            display: grid;
+            grid-template-columns: auto auto auto;
+            gap: 10px;
+            background-color: #1D57C4;
+        }
+
+        .grid-container div {
+            background-color: #EBEEF3;
+            text-align: center;
+            padding: 20px 0;
+            font-size: 18px;
+        }
+
+        .item-1 {
+            grid-row: 1 / 4;
+        }
+
+    /* grid-row: 1 / 4  means the element will span from the first row to the fourth row but exclude or not include the fourth row */
+    /* grid-column: 2 / 5  means the element will span from the second column to the fifth column but exclude or not include the fifth column */
+
+        .item-2 {
+            grid-column: 2 / 5;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="grid-container">
+        <div class="item-1">div1</div>
+        <div class="item-2">div2</div>
+        <div class="item-3">div3</div>
+        <div class="item-4">div4</div>
+        <div class="item-5">div5</div>
+        <div class="item-6">div6</div>
+        <div class="item-7">div7</div>
+        <div class="item-8">div8</div>
+        <div class="item-9">div9</div>
+        <div class="item-10">div10</div>
+        <div class="item-11">div11</div>
+        <div class="item-12">div12</div>
+    </div>
+</body>
+
+</html>

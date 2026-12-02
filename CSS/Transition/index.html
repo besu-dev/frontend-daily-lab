@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition</title>
+    <style>
+        /* transition is css property that allow animate or change properties smoothly over time */
+        /* can combine money transition property for dynamic effects */
+        input {
+            width: 80px;
+            height: 30px;
+            background-color: #2f5fff;
+            padding: 5px 15px;
+            border: 1px solid #2f5fff;
+            border-radius: 5px;
+            color: aliceblue;
+            transition: width 3s ease, height 3s ease, background-color 3s ease;
+        }
+
+        /* css transition properties are transition-property, transition-duration, transition-timing-function, and transition-delay */
+
+        /* transition-property is specify properties on which to apply the transition */
+        /* transition-duration is specified how long the animation should take */
+        /* transition-timing-function is used to specify transition timing function like ease, linear, ease-in, ease-out, etc. */
+        /* transition-delay is specified the delay before the animation starts */
+
+        /* transition-timing-function is used to control transition progression between initial and final states */
+
+        /* ease: slowly start at the beginning then speed up in the middle, and slow down at the end */
+        /* linear: move at a constant speed  then not have acceleration and deceleration */
+        /* eas  */
+
+        input:hover {
+            width: 120px;
+            height: 40px;
+            background-color: #E88E0C;
+            border: 1px solid #E88E0C;
+        }
+
+        button {
+            width: fit-content;
+            height: 30px;
+            margin: 10px;
+            background-color: #2f5fff;
+            padding: 5px 15px;
+            border: 1px solid #2f5fff;
+            border-radius: 5px;
+            color: aliceblue;
+            transition: 3s ease;
+        }
+
+        .button:hover {
+            transform: rotate(45deg);
+            width: 120px;
+            height: 40px;
+            background-color: #E88E0C;
+            border: 1px solid #E88E0C;
+        }
+
+        .btn:hover{
+            transform:translatex(10px);
+        }
+
+        .btn1:hover{
+            transform:rotatey(360deg);
+        }
+
+        .btn2:hover{
+            transform:scale(1.5);
+        }
+    </style>
+</head>
+
+<body>
+    <input type="button" value="LOGIN">
+
+    <button class="button">CLICK ME</button>
+    <button class="btn">CLICK ME</button>
+    <button class="btn1">CLICK ME</button>
+    <button class="btn2">CLICK ME</button>
+</body>
+
+</html>

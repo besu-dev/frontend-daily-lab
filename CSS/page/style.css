@@ -1,0 +1,22 @@
+h2 {
+  text-transform: capitalize;
+  color: green;
+  text-decoration: underline;
+}
+
+p {
+    size: 20px;
+    color: blue;
+}
+
+div {
+  border: 1px solid orange;
+  width: 350px;
+  height: 150px;
+  border-radius: 10px;
+  overflow: scroll;
+  overflow: auto;
+  overflow: hidden;
+  overflow: visible;
+  overflow-y: scroll;
+}

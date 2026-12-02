@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>display</title>
+    <style>
+        .box {
+            border: 1px solid tomato;
+            display: inline;
+            margin: 10px;
+            padding: 5px 15px;
+            border-radius: 8px;
+
+        }
+
+        .B {
+            border: 1px solid tomato;
+            display: inline-block;
+            margin: 5px;
+            width: 100px;
+            height: 60px;
+            border-radius: 8px;
+            padding: 5px 10px;
+        }
+
+        span {
+            display: block;
+            border: 1px solid darkcyan;
+            margin: 5px;
+            width: fit-content;
+            padding: 5px 10px;
+            border-radius: 8px;
+        }
+
+        .hi{
+            visibility: hidden;
+        }
+
+        h2 {
+            text-transform: capitalize;
+            color: rgb(46, 192, 146);
+        }
+    </style>
+</head>
+
+<body>
+    <h2>display inline property:</h2>
+    <div class="box">box1</div>
+    <div class="box">box2</div>
+    <div class="box">box3</div>
+
+    <h2>display inline-block property:</h2>
+    <div class="B">box1</div>
+    <div class="B">box2</div>
+    <div class="B">box3</div>
+
+    <h2>display block property:</h2>
+    <span>box1</span>
+    <span>box2</span>
+    <span>box3</span>
+</body>
+
+</html>

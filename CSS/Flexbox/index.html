@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*
+        FLEXBOX:
+        - Flexbox is a CSS layout system used to arrange and align HTML elements.
+        - It helps distribute space between elements automatically.
+        - It makes layouts flexible without needing to know exact element sizes.
+        */
+        .container {
+            display: flex;
+            justify-content: space-around;
+            /* justify-content is used to align items along the main  or x axis and have money values like flex-start, flex-end, center, space-between,space-evenly etc. */
+            /* space-around: elements are equally spaced around the container, with equal space between them and the edges of the container. but space between elements and the edge of container is not equal. */
+
+
+            /*
+            space-evenly :elemnts are distributed equally spaced between them and its edge of the container.
+             */
+        }
+
+        .box {
+            display: flex;
+            width: 100px;
+            height: 100px;
+            margin: 10px;
+            background-color: red;
+            border-radius: 10px;
+        }
+
+        .container {
+            align-items: flex-start;
+            height: 30vh;
+            /* to apply align-items property must specify a height for the container but not specify height align-items is not applied */
+        }
+
+        /* align-items is CSS property which used to align or arrange elements vertically */
+
+        /* align-items values: flex-start, flex-end, center, stretch, baseline */
+
+        .b-container {
+            display: flex;
+            justify-content: center;
+            align-items: baseline;
+        }
+
+        .box1 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 0 10px;
+            width: 100px;
+            height: 100px;
+            margin: 10px;
+            background-color: tomato;
+            border-radius: 10px;
+        }
+
+        .box1:nth-child(1) {
+            font-size: 20px;
+        }
+
+        .box1:nth-child(2) {
+            font-size: 30px;
+        }
+
+        .box1:nth-child(3) {
+            width: 200px;
+            font-size: 37px;
+        }
+
+        .f-container {
+            display: flex;
+            flex-wrap: wrap;
+            /* flex-wrap is a CSS property which used to control distribution behavior of flex item in flex container  within  flex container have insufficient space put elements on new line */
+            /* values: nowrap, wrap, wrap-reverse */
+        }
+
+        .F-box {
+            display: flex;
+            width: 200px;
+            height: 100px;
+            margin: 10px;
+            background-color: green;
+            border-radius: 10px;
+        }
+
+        .align-content {
+            display: flex;
+            border: 2px solid red;
+            border-radius: 10px;
+            height: 600px;
+            flex-wrap: wrap;
+            align-content: flex-end;
+            /* align-content is a css property that controls the distribution of flex lines in flex container */
+        }
+
+        /* align-content is a css property that controls the distribution of flex lines in flex container */
+
+        /* basic difference between align-items and align-content:
+    align-items aligns and controls the distribution of the flex items along the cross Axis or vertical axis
+    but align-content controls the distribution of the flex lines in the flex container
+    then align-content is used to manage the alignment of line  */
+
+        /* values of align-content: flex-start, flex-end, center, stretch, space-between, space-around */
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+    <h2 style="text-transform: capitalize; text-align: center; color: cadetblue;">align-items:baseline property</h2>
+    <div class="b-container">
+        <div class="box1">Hello</div>
+        <div class="box1"> I Am</div>
+        <div class="box1"> Web dev</div>
+    </div>
+
+    <!-- flex-wrap is a CSS property which used to control distribution behavior of flex item in flex container  within  flex container have insufficient space put elements on new line -->
+    <h2 style="text-transform: capitalize; text-align: center; color: cadetblue;">flex-wrap property</h2>
+    <div class="f-container">
+        <div class="F-box"></div>
+        <div class="F-box"></div>
+        <div class="F-box"></div>
+        <div class="F-box"></div>
+        <div class="F-box"></div>
+        <div class="F-box"></div>
+        <div class="F-box"></div>
+        <div class="F-box"></div>
+        <div class="F-box"></div>
+        <div class="F-box"></div>
+    </div>
+
+    <h2 style="text-transform: capitalize; text-align: center; color: cadetblue;">align-content property</h2>
+    <div class="align-content">
+        <div class="F-box"></div>
+        <div class="F-box"></div>
+        <div class="F-box"></div>
+        <div class="F-box"></div>
+        <div class="F-box"></div>
+        <div class="F-box"></div>
+        <div class="F-box"></div>
+        <div class="F-box"></div>
+        <div class="F-box"></div>
+        <div class="F-box"></div>
+    </div>
+</body>
+
+</html>

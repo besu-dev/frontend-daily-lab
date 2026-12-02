@@ -1,0 +1,27 @@
+p{
+    color: tomato;
+}
+
+h1{
+    color:rgb(0, 255, 0);
+}
+
+.container{
+    background-color: #ff6600;
+    width: fit-content;
+    padding: 10px;
+    text-transform: capitalize;
+    border-radius: 10px;
+}
+
+#box1{
+    margin-top: 20px;
+    background-color: rgba(255, 102, 0,0.5);
+}
+
+.linear{
+    width: 100px;
+    height: 100px;
+    background-color: linear-gradient(to left,orange,red);
+}
+

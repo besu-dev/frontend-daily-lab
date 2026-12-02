@@ -1,16 +1,29 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+/* to create a grid container use display: grid */
 
-.container {
+/* to create rows and columns use grid-template-rows and grid-template-columns */
+
+.grid {
   display: grid;
-  background-color: tomato;
   grid-template-rows: 100px 200px;
+  /* grid-template-rows:100px 200px; means create two rows with height of 100px and 200px */
   grid-template-columns: 1fr 2fr 3fr;
+  /* grid-template-columns:1fr 2fr 3fr; means create three columns with width of 1fr, 2fr and 3fr */
+  /* fr means fraction of the available space */
+  gap: 10px;
+  border: 2px solid tomato;
+  padding: 10px;
+  border-radius: 30px;
+
+  /* grid-gap property is used to set the gap between grid items. it can Accept two values: first value is gap between rows and second values is gap between columns */
+  /*  */
 }
-/* to create rows in grid use grid-template-rows */
-/* to create columns in grid use grid-template-columns */
-/* fr = fraction of available space */
-/* if  columns of grid are equal, you can use repeat() function with number of times to repeat e.g grid-template-columns: repeat(3, 1fr); */
+.grid-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid tomato;
+  width: 100px;
+  height: 100px;
+  border-radius: 10px;
+  background-color: lightblue;
+}

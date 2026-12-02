@@ -8,12 +8,17 @@
 </head>
 
 <body>
-    <table>
+    <table border="1" cellspacing="0" bordercolor="blue" bgcolor="tomato">
+        <caption>This is table caption which used to title or explanation of table </caption>
+       <thead>
         <tr>
             <th>Product name</th>
             <th>Quantity</th>
             <th>price</th>
         </tr>
+        
+       </thead>
+       <tbody>
         <tr>
             <td>mouse</td>
             <td>10</td>
@@ -24,9 +29,10 @@
             <td>20</td>
             <td>500</td>
         </tr>
+       </tbody>
     </table>
     <h2>Table 2</h2>
-    <table border="1" cellspacing="0"> 
+    <table border="1" cellspacing="0" width="300px" height="150px">
         <tr>
             <th>Name</th>
             <th>Subject</th>
@@ -44,7 +50,7 @@
             <td>85</td>
             <td>B</td>
         </tr>
-        
+
         <tr>
             <td rowspan="2">Abebe</td>
             <td>HTML</td>
@@ -55,6 +61,10 @@
             <td>CSS</td>
             <td>75</td>
             <td>C</td>
+        </tr>
+        <tr>
+            <td>total</td>
+            <td colspan="3" align="center">34</td>
         </tr>
     </table>
 </body>
